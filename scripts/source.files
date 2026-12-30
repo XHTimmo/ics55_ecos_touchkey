@@ -1,5 +1,6 @@
 .github/workflows/digital.yml
 .gitignore
+LICENSE
 Makefile
 NOTICE.md
 README.md

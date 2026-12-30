@@ -6,6 +6,10 @@
 
 **可用于 SoC 集成评估，尚不能用于流片。** B7 无 PAD 核心的局部修正版通过社区块级 DRC、天线和 LVS，保留 60 条 ERC 提示。带 PANA2C 的版本有 7,658 条 DRC 标记，完整器件级 LVS 失败。20 pF 基准下已演示 0.5 pF 增量检测，50 pF 下只验证读数能力。
 
+## 许可证
+
+本项目公开发布的原创内容采用 [Apache License 2.0](LICENSE)（`Apache-2.0`）。第三方材料、外部依赖及内部验证包的使用范围见 [NOTICE.md](NOTICE.md)。
+
 ## 从源码开始
 
 在工程根目录运行以下命令。默认回归使用 GNU Make 4、Icarus Verilog、C11 编译器、Python 3、Yosys，无需 PDK 或商业授权。
