@@ -13,7 +13,7 @@ parser.add_argument("kind", choices=["source", "internal"])
 kind = parser.parse_args().kind
 os.chdir(Path(__file__).resolve().parents[1])
 os.umask(0o077)
-name = "ics55_ecos_touchkey"
+name = "ics55_touchkey"
 version = Path('VERSION').read_text().strip()
 archive = Path('dist') / f'{name}-{version}-{kind}.tar.gz'
 archive.parent.mkdir(exist_ok=True)

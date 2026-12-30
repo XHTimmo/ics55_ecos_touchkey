@@ -40,7 +40,7 @@ make test
 
 ## 内部验证包
 
-将匹配的 `internal` 压缩包解压到源码包的同级目录，两者合并到同一个 `ics55_ecos_touchkey/` 根目录。先执行 `make evidence` 核对快照。内部包包含 PDK 相关视图，不应提交至公开仓库。
+将匹配的 `internal` 压缩包解压到源码包的同级目录，两者合并到同一个 `ics55_touchkey/` 根目录。先执行 `make evidence` 核对快照。内部包包含 PDK 相关视图，不应提交至公开仓库。
 
 | 目标 | 用途 |
 |---|---|
