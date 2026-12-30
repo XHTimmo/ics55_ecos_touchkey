@@ -1,0 +1,17 @@
+# Copy to local.mk. Use absolute paths, with no spaces, for external tools and data.
+# PDK := /data/pdk/icsprout55-pdk
+# COMMUNITY := /data/pdk/icsprout55-pdk/community/pr-58
+# PYTHON := /opt/venvs/ics55/bin/python
+# NG_PREFIX := /opt/ngspice-shared
+# VERILATOR := verilator
+# IVERILOG := iverilog
+# VVP := vvp
+# YOSYS := yosys
+# XSCHEM := xschem
+# XSCHEMRC := /data/openpdk/ics55/libs.tech/xschem/xschemrc
+# XSCHEM_SHAREDIR := /usr/share/xschem
+# KLAYOUT := /opt/klayout/bin/klayout
+# KLAYOUT_LIBDIR := /opt/klayout/lib/klayout
+# ECC_ENV := /opt/ecc/activate.sh
+# ECC_PYTHON := /opt/ecc/bin/python3
+# JOBS := 2

@@ -1,0 +1,100 @@
+* core
+.subckt touchcore sense vdd vss rst en1 en2 en4 out sleep
+Munit4z0 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit2z1 n2 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitbiasz2 bn bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit1z3 n1 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z4 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitrefz5 bp bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z6 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitbiasz7 bn bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit2z8 n2 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z9 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z10 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit2z11 n2 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitbiasz12 bn bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z13 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitrefz14 bp bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z15 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit1z16 n1 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitbiasz17 bn bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit2z18 n2 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munit4z19 n4 bp vdd vdd pm1p2_svt_lp w=1u l=1u
+Munitplusz0 left sense tail vss nm1p2_svt_lp w=2.5u l=0.36u
+Munitminusz1 right ref tail vss nm1p2_svt_lp w=2.5u l=0.36u
+Munitminusz2 right ref tail vss nm1p2_svt_lp w=2.5u l=0.36u
+Munitplusz3 left sense tail vss nm1p2_svt_lp w=2.5u l=0.36u
+Munitlz0 left left vdd vdd pm1p2_svt_lp w=1u l=0.5u
+Munitrz1 right left vdd vdd pm1p2_svt_lp w=1u l=0.5u
+Munitrz2 right left vdd vdd pm1p2_svt_lp w=1u l=0.5u
+Munitlz3 left left vdd vdd pm1p2_svt_lp w=1u l=0.5u
+Mdis sense rst vss vss nm1p2_svt_lp w=4u l=0.12u
+Ms1 sense en1 n1 vdd pm1p2_svt_lp w=1u l=0.12u
+Ms2 sense en2 n2 vdd pm1p2_svt_lp w=2u l=0.12u
+Ms4 sense en4 n4 vdd pm1p2_svt_lp w=4u l=0.12u
+Mdiode bn bn vss vss nm1p2_svt_lp w=2u l=0.5u
+Mtail tail bn vss vss nm1p2_svt_lp w=4u l=0.5u
+Mpa bar right vdd vdd pm1p2_svt_lp w=.6u l=.12u
+Mna bar right vss vss nm1p2_svt_lp w=.3u l=.12u
+Mpb out bar vdd vdd pm1p2_svt_lp w=.6u l=.12u
+Mnb out bar vss vss nm1p2_svt_lp w=.3u l=.12u
+Mclear right rst vss vss nm1p2_svt_lp w=.5u l=.18u
+Mip wake sleep vdd vdd pm1p2_svt_lp w=1u l=.18u
+Min wake sleep vss vss nm1p2_svt_lp w=.5u l=.18u
+Mgate vb wake vss vss nm1p2_svt_lp w=2u l=.36u
+Moff bp wake vdd vdd pm1p2_svt_lp w=.6u l=.5u
+Mstop bn sleep vss vss nm1p2_svt_lp w=.5u l=.5u
+Mdiv vt sleep vdd vdd pm1p2_svt_lp w=3u l=.36u
+Mfb left out tail vss nm1p2_svt_lp w=.14u l=4u
+XRbias0 bp bias1 re_hrpo_2t w=2u l=64u
+XRbias1 bias1 bias2 re_hrpo_2t w=2u l=64u
+XRbias2 bias2 bias3 re_hrpo_2t w=2u l=64u
+XRbias3 bias3 bias4 re_hrpo_2t w=2u l=64u
+XRbias4 bias4 bias5 re_hrpo_2t w=2u l=64u
+XRbias5 bias5 bias6 re_hrpo_2t w=2u l=64u
+XRbias6 bias6 bias7 re_hrpo_2t w=2u l=64u
+XRbias7 bias7 bias8 re_hrpo_2t w=2u l=64u
+XRbias8 bias8 bias9 re_hrpo_2t w=2u l=64u
+XRbias9 bias9 bias10 re_hrpo_2t w=2u l=64u
+XRbias10 bias10 bias11 re_hrpo_2t w=2u l=64u
+XRbias11 bias11 bias12 re_hrpo_2t w=2u l=64u
+XRbias12 bias12 bias13 re_hrpo_2t w=2u l=64u
+XRbias13 bias13 bias14 re_hrpo_2t w=2u l=64u
+XRbias14 bias14 bias15 re_hrpo_2t w=2u l=64u
+XRbias15 bias15 bias16 re_hrpo_2t w=2u l=64u
+XRbias16 bias16 bias17 re_hrpo_2t w=2u l=64u
+XRbias17 bias17 bias18 re_hrpo_2t w=2u l=64u
+XRbias18 bias18 bias19 re_hrpo_2t w=2u l=64u
+XRbias19 bias19 bias20 re_hrpo_2t w=2u l=64u
+XRbias20 bias20 bias21 re_hrpo_2t w=2u l=64u
+XRbias21 bias21 vb re_hrpo_2t w=2u l=64u
+XRupper0 vt upper1 re_hrpo_2t w=2u l=64u
+XRupper1 upper1 upper2 re_hrpo_2t w=2u l=64u
+XRupper2 upper2 upper3 re_hrpo_2t w=2u l=64u
+XRupper3 upper3 upper4 re_hrpo_2t w=2u l=64u
+XRupper4 upper4 upper5 re_hrpo_2t w=2u l=64u
+XRupper5 upper5 upper6 re_hrpo_2t w=2u l=64u
+XRupper6 upper6 upper7 re_hrpo_2t w=2u l=64u
+XRupper7 upper7 upper8 re_hrpo_2t w=2u l=64u
+XRupper8 upper8 upper9 re_hrpo_2t w=2u l=64u
+XRupper9 upper9 upper10 re_hrpo_2t w=2u l=64u
+XRupper10 upper10 upper11 re_hrpo_2t w=2u l=64u
+XRupper11 upper11 upper12 re_hrpo_2t w=2u l=64u
+XRupper12 upper12 upper13 re_hrpo_2t w=2u l=64u
+XRupper13 upper13 ref re_hrpo_2t w=2u l=64u
+XRlower0 ref lower1 re_hrpo_2t w=2u l=64u
+XRlower1 lower1 lower2 re_hrpo_2t w=2u l=64u
+XRlower2 lower2 lower3 re_hrpo_2t w=2u l=64u
+XRlower3 lower3 lower4 re_hrpo_2t w=2u l=64u
+XRlower4 lower4 lower5 re_hrpo_2t w=2u l=64u
+XRlower5 lower5 lower6 re_hrpo_2t w=2u l=64u
+XRlower6 lower6 lower7 re_hrpo_2t w=2u l=64u
+XRlower7 lower7 lower8 re_hrpo_2t w=2u l=64u
+XRlower8 lower8 lower9 re_hrpo_2t w=2u l=64u
+XRlower9 lower9 lower10 re_hrpo_2t w=2u l=64u
+XRlower10 lower10 lower11 re_hrpo_2t w=2u l=64u
+XRlower11 lower11 lower12 re_hrpo_2t w=2u l=64u
+XRlower12 lower12 lower13 re_hrpo_2t w=2u l=64u
+XRlower13 lower13 vss re_hrpo_2t w=2u l=64u
+.ends touchcore
+.end
