@@ -1,0 +1,15 @@
+{
+  "name":"touch_apb", "width":32, "address_unit_bits":8, "window_bytes":256,
+  "field_format":["name","lsb","width","access"],
+  "registers":[
+    {"name":"CTRL","offset":0,"reset":16,"fields":[["START",0,1,"pulse"],["STREAM",1,1,"rw"],["IE",2,1,"rw"],["LONG",3,1,"rw"],["AUTO",4,1,"rw"],["PAIRED",5,1,"rw"],["EXTENDED",6,1,"rw"]]},
+    {"name":"STATUS","offset":4,"reset":8,"fields":[["READY",0,1,"w1c"],["BUSY",1,1,"ro"],["FAULT",2,1,"ro"],["WAS_LONG",3,1,"ro"],["RETRY",4,1,"ro"],["SHORT_OK",5,1,"ro"]],"ack_clears":["READY","FAULT"]},
+    {"name":"WARMUP","offset":8,"reset":100,"fields":[["CYCLES",0,16,"rw"]],"max_write":1000},
+    {"name":"SCORE","offset":12,"reset":0,"fields":[["Q8",0,32,"ro"]]},
+    {"name":"PAIR0","offset":16,"reset":0,"fields":[["SLOW",0,16,"ro"],["FAST",16,16,"ro"]]},
+    {"name":"PAIR1","offset":20,"reset":0,"fields":[["SLOW",0,16,"ro"],["FAST",16,16,"ro"]]},
+    {"name":"PAIR2","offset":24,"reset":0,"fields":[["SLOW",0,16,"ro"],["FAST",16,16,"ro"]]},
+    {"name":"PAIR3","offset":28,"reset":0,"fields":[["SLOW",0,16,"ro"],["FAST",16,16,"ro"]]},
+    {"name":"FIRST_SCORE","offset":32,"reset":0,"fields":[["Q8",0,32,"ro"]]}
+  ]
+}

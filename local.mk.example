@@ -15,3 +15,5 @@
 # ECC_ENV := /opt/ecc/activate.sh
 # ECC_PYTHON := /opt/ecc/bin/python3
 # JOBS := 2
+# PICORV32 := /data/retroSoC/rtl/mini/core/picorv32.v
+# CROSS_COMPILE := riscv64-unknown-elf-

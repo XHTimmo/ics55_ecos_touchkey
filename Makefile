@@ -18,7 +18,16 @@ export PYTHON ECC_PYTHON WORKSPACE PDK COMMUNITY NG_PREFIX JOBS KLAYOUT KLAYOUT_
 RTL := $(strip $(file <rtl/files.f))
 .PHONY: test rtl firmware synth layout schematic pv pex cosim cosim-pex ecc-check ecc evidence package internal-package check-package clean
 
-test: rtl firmware synth
+export PICORV32 CROSS_COMPILE
+.PHONY: regs regs-update soc
+regs-update:
+	$(PYTHON) scripts/registers.py --write
+regs:
+	$(PYTHON) scripts/registers.py
+	$(CC) -std=c11 -Wall -Wextra -Werror -Ifirmware/include -x c -fsyntax-only firmware/include/touchkey_irq.h
+soc: regs
+	bash verification/soc/run.sh
+test: regs rtl firmware synth
 
 build:
 	mkdir -p $@

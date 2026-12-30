@@ -14,7 +14,8 @@ kind = parser.parse_args().kind
 os.chdir(Path(__file__).resolve().parents[1])
 os.umask(0o077)
 name = "ics55_ecos_touchkey"
-archive = Path("dist") / f"{name}-0.1.0-b7-{kind}.tar.gz"
+version = Path('VERSION').read_text().strip()
+archive = Path('dist') / f'{name}-{version}-{kind}.tar.gz'
 archive.parent.mkdir(exist_ok=True)
 if kind == "source":
     files = Path("scripts/source.files").read_text().splitlines()

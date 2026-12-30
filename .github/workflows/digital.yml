@@ -1,0 +1,20 @@
+name: Digital IP regression
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install digital tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog yosys gcc make python3
+      - name: Check delivery list and test source archive
+        run: |
+          git ls-files | LC_ALL=C sort | diff -u scripts/source.files -
+          make check-package

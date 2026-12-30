@@ -1,7 +1,9 @@
+.github/workflows/digital.yml
 .gitignore
 Makefile
 NOTICE.md
 README.md
+VERSION
 analog/layout/layout.py
 analog/layout/macro.py
 analog/layout/mos.txt
@@ -10,10 +12,14 @@ analog/spice/pre.inc
 analog/touchcore_bb.v
 analog/xschem/touchcore.sch
 docs/PANA2C.md
+docs/datasheet.md
 docs/integration.md
+docs/rv32.md
 docs/verification.md
 firmware/examples/poll.c
 firmware/include/touchkey.h
+firmware/include/touchkey_irq.h
+firmware/include/touchkey_regs.h
 flow/ecc/assemble.py
 flow/ecc/ecc.toml
 flow/ecc/eco.sh
@@ -41,11 +47,13 @@ reports/timing.csv
 reports/validated.csv
 requirements-physical.txt
 rtl/files.f
+rtl/registers.json
 rtl/touch_apb.sv
 rtl/touch_burst.sv
 rtl/touchkey_top.sv
 scripts/evidence.py
 scripts/package.py
+scripts/registers.py
 scripts/source.files
 scripts/unpack-test.sh
 verification/cosim/run.py
@@ -56,3 +64,8 @@ verification/rtl/apb_tb.sv
 verification/rtl/pair_vectors.txt
 verification/rtl/vectors.txt
 verification/rtl/wave_tb.sv
+verification/soc/main.c
+verification/soc/ram.ld
+verification/soc/run.sh
+verification/soc/soc_tb.sv
+verification/soc/start.S
